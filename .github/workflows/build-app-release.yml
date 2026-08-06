@@ -27,6 +27,7 @@ jobs:
         with:
           tag: ${{ github.ref_name }}
           name: Release ${{ github.ref_name }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           artifacts: "build/app/outputs/apk/*"
           draft: true
           prerelease: true
